@@ -1,0 +1,739 @@
+498	Spectre	6
+499	Gallardo	7
+500	Murcielago	7
+501	Murcielago LP640	7
+502	Revuelto	7
+707	GR86	1
+503	S-Type	9
+504	X-Type	9
+505	Clubvan	10
+506	Convertible	10
+507	Cooper	10
+508	Countryman Electric	10
+509	Coupe	10
+510	Hardtop 2 Door	10
+511	Hardtop 4 Door	10
+512	Roadster	10
+513	Arnage	12
+514	Azure	12
+515	Azure T	12
+516	Bentayga EWB	12
+517	Brooklands	12
+518	Continental GT	12
+519	Continental GTC	12
+708	Prius c	1
+709	GLS	5
+428	4Runner	1
+429	4Runner i-FORCE MAX	1
+430	86	1
+431	Avalon	1
+432	Avalon Hybrid	1
+433	bZ	1
+434	bZ Woodland	1
+435	bZ4X	1
+436	C-HR	1
+437	Camry	1
+438	Camry Hybrid	1
+439	Celica	1
+440	Corolla	1
+441	Corolla Cross	1
+520	296 GTB	16
+521	296 GTS	16
+522	430 Scuderia	16
+523	458 Speciale	16
+524	458 Spider	16
+525	488 GTB	16
+526	488 Pista	16
+527	488 Spider	16
+710	Mercedes-AMG GLS	5
+711	Mercedes-Maybach EQS SUV	5
+712	Mercedes-EQ EQS	5
+713	Mercedes-Maybach GLS	5
+714	Mercedes-AMG C-Class	5
+715	GLE Coupe	5
+716	Mercedes-AMG S-Class	5
+717	Mercedes-AMG E-Class	5
+718	Mercedes-AMG CLE	5
+719	SQ8 Sportback e-tron	8
+720	SQ5 Sportback	8
+721	S6 Sportback e-tron	8
+722	A6 e-tron	8
+723	SQ8 e-tron	8
+724	Q4 Sportback e-tron	8
+725	RS Q8	8
+726	S5 Sportback	8
+727	SQ6 Sportback e-tron	8
+728	S6 e-tron	8
+729	GR Supra	14
+730	GR86	14
+443	Corolla Hatchback	1
+444	Corolla Hybrid	1
+445	Corolla iM	1
+446	Cressida	1
+447	Crown	1
+448	Crown Signia	1
+449	Echo	1
+450	FJ Cruiser	1
+451	GR Corolla	1
+452	GR Supra	1
+453	200SX	2
+454	240SX	2
+455	300ZX	2
+456	350Z	2
+457	370Z	2
+458	Altima	2
+459	ARIYA	2
+460	Armada	2
+461	cube	2
+462	Frontier Crew Cab	2
+463	Frontier King Cab	2
+464	Frontier Regular Cab	2
+465	GT-R	2
+466	JUKE	2
+467	Kicks	2
+468	Kicks Play	2
+469	King Cab	2
+470	LEAF	2
+471	Maxima	2
+472	Murano	2
+473	NV1500 Cargo	2
+474	NV200	2
+475	NV200 Taxi	2
+476	NV2500 HD Cargo	2
+528	599 GTB Fiorano	16
+529	599 GTO	16
+530	612 Scaglietti	16
+531	812 Competizione	16
+532	718 Spyder	17
+533	918 Spyder	17
+534	928	17
+535	968	17
+536	Carrera GT	17
+537	Cayenne Coupe	17
+538	Cayenne EV	17
+539	Macan Electric	17
+540	Taycan	17
+541	Taycan Cross Turismo	17
+542	Taycan Sport Turismo	17
+543	Elantra Hybrid	19
+544	Elantra N	19
+545	Entourage	19
+546	Excel	19
+547	IONIQ 5	19
+548	IONIQ 5 N	19
+549	IONIQ 6	19
+550	IONIQ 6 N	19
+551	200SX	21
+552	240SX	21
+553	300ZX	21
+554	350Z	21
+555	Amanti	22
+556	Borrego	22
+557	Carnival	22
+558	Carnival Hybrid	22
+559	EV3	22
+560	EV4	22
+561	EV6	22
+562	EV9	22
+563	Forte5	22
+564	K4	22
+565	K4 Hatchback	22
+566	K5	22
+567	164	23
+568	4C Spider	23
+569	Giulia	23
+570	Spider	23
+571	Tonale	23
+572	HS	25
+573	IS F	25
+574	LFA	25
+575	RZ	25
+576	TX	25
+577	323	26
+578	626	26
+579	929	26
+580	B-Series Cab Plus	26
+581	B-Series Extended Cab	26
+582	B-Series Regular Cab	26
+583	CX-30	26
+584	CX-50	26
+585	CX-50 Hybrid	26
+586	CX-7	26
+587	CX-70	26
+588	CX-70 PHEV	26
+589	CX-90	26
+590	CX-90 PHEV	26
+591	Millenia	26
+592	MPV	26
+593	MX-3	26
+594	Eletre	28
+595	Elise	28
+596	Emira	28
+597	Evora 400	28
+598	Evora GT	28
+599	Exige	28
+600	Exige S	28
+601	500 Abarth	30
+602	500c	30
+603	500c Abarth	30
+604	500e	30
+605	B9 Tribeca	32
+606	Baja	32
+607	Crosstrek Hybrid	32
+608	Forester Hybrid	32
+609	Justy	32
+610	Loyale	32
+611	Solterra	32
+612	SVX	32
+613	Trailseeker	32
+614	Tribeca	32
+615	Uncharted	32
+616	3000GT	33
+617	Eclipse	33
+618	Endeavor	33
+619	Expo	33
+620	Galant	33
+621	Mighty Max Macro Cab	33
+622	Mighty Max Regular Cab	33
+623	Montero	33
+624	Montero Sport	33
+625	Outlander PHEV	33
+626	Precis	33
+627	Raider Double Cab	33
+628	Raider Extended Cab	33
+731	XC90	11
+732	XC40 Recharge	11
+733	XC40	11
+477	DB12	3
+478	DB9 GT	3
+479	DBS 770 Ultimate	3
+480	DBS Superleggera	3
+481	DBX	3
+629	Coupe	34
+630	GranCabrio	34
+631	GranSport	34
+632	Grecale	34
+633	MC20	34
+634	Spyder	34
+635	Allante	35
+636	ATS-V	35
+637	Brougham	35
+638	Catera	35
+639	Celestiq	35
+640	CT4	35
+641	CT4-V	35
+642	CT5	35
+643	CT5-V	35
+644	CT6-V	35
+645	CTS-V	35
+646	DeVille	35
+734	GR Corolla	14
+735	Corolla Hybrid	14
+736	Corolla Hatchback	14
+737	X7	18
+738	X5 M	18
+739	X1	18
+740	Hornet	42
+647	300M	40
+648	Aspen	40
+649	Cirrus	40
+650	Concorde	40
+651	Crossfire	40
+652	Fifth Ave	40
+653	Grand Voyager	40
+654	Imperial	40
+655	LeBaron	40
+656	LHS	40
+657	New Yorker	40
+658	Pacifica Hybrid	40
+659	Prowler	40
+660	PT Cruiser	40
+741	Prius	1
+742	Prius v	1
+743	Prius Plug-in Hybrid	1
+744	Soul EV	22
+745	Spark EV	36
+662	Town & Country	40
+663	Voyager	40
+664	Avenger	42
+665	Caliber	42
+666	Caravan Cargo	42
+667	Caravan Passenger	42
+668	Charger Daytona	42
+669	Colt	42
+670	D150 Club Cab	42
+671	D150 Regular Cab	42
+672	D250 Club Cab	42
+673	D250 Regular Cab	42
+674	D350 Club Cab	42
+675	D350 Regular Cab	42
+676	Dakota Club Cab	42
+677	Dakota Crew Cab	42
+678	Dakota Extended Cab	42
+679	Dakota Quad Cab	42
+680	Dakota Regular Cab	42
+681	Daytona	42
+682	Cybertruck	43
+683	Model Y	43
+485	Rapide AMR	3
+486	Rapide S	3
+487	Vanquish S	3
+488	Virage	3
+489	Atlas Cross Sport	4
+684	C40 Recharge	11
+685	EC40	11
+686	Bronco	13
+687	Bronco Sport	13
+491	Cabrio (New)	4
+492	Cabriolet	4
+493	Corrado	4
+494	Eurovan	4
+495	Fox	4
+688	4Runner i-FORCE MAX	14
+689	Avalon Hybrid	14
+690	bZ4X	14
+691	C-HR	14
+692	Accord Hybrid	15
+693	Civic Hybrid	15
+694	Civic Type R	15
+695	Clarity Fuel Cell	15
+696	Clarity Plug-in Hybrid	15
+697	12 Cilindri	16
+698	2 Series	18
+699	3 Series	18
+700	4 Series	18
+701	5 Series	18
+702	7 Series	18
+703	8 Series	18
+704	i3	18
+705	ARIYA	21
+706	Frontier Crew Cab	21
+1	A90	1
+2	R35	2
+3	V8 Vantage	3
+4	DB9	3
+5	Rapide	3
+6	V12 Vantage	3
+7	Vanquish	3
+8	DB11	3
+9	Vanquish Zagato	3
+10	DBS	3
+11	Vantage	3
+12	Golf	4
+13	Passat	4
+14	Touareg	4
+15	Jetta	4
+16	GTI	4
+17	Eos	4
+18	Golf SportWagen	4
+19	e-Golf	4
+20	Beetle	4
+21	CC	4
+22	Tiguan	4
+23	Golf GTI	4
+24	Golf R	4
+25	Golf Alltrack	4
+26	Atlas	4
+27	Tiguan Limited	4
+28	Arteon	4
+29	Sprinter	5
+30	SL-Class	5
+31	SLK-Class	5
+32	E-Class	5
+33	CLS-Class	5
+34	CLA-Class	5
+35	GLA-Class	5
+36	C-Class	5
+37	S-Class	5
+38	SLS-Class	5
+39	B-Class	5
+40	GL-Class	5
+41	G-Class	5
+42	GLK-Class	5
+43	ML-Class	5
+44	L1013	5
+45	L1113	5
+46	L1116	5
+47	L1316	5
+48	L1418	5
+49	L1117	5
+50	L1317	5
+51	L1419	5
+52	LP1419	5
+53	LPS1525	5
+54	Phantom	6
+55	Ghost	6
+56	Wraith	6
+57	Dawn	6
+58	Cullinan	6
+59	Aventador	7
+60	Huracan	7
+61	URUS	7
+62	TT	8
+63	A4	8
+64	S4	8
+65	A6	8
+66	A8	8
+67	A3	8
+68	S6	8
+69	S8	8
+70	Q7	8
+71	A5	8
+72	S5	8
+73	R8	8
+74	TTS	8
+75	Q5	8
+76	RS 5	8
+77	A7	8
+78	Q3	8
+79	SQ5	8
+80	S3	8
+81	S7	8
+82	RS 7	8
+83	A4 allroad	8
+84	RS 3	8
+85	TT RS	8
+86	Q8	8
+87	XJ	9
+88	XF	9
+89	XK	9
+90	F-TYPE	9
+91	XE	9
+92	F-PACE	9
+93	E-PACE	9
+94	I-PACE	9
+95	Cooper Convertible	10
+96	Hardtop	10
+97	Countryman	10
+98	Cooper Coupe	10
+99	Cooper Roadster	10
+100	Paceman	10
+101	Clubman	10
+102	S60	11
+103	S80	11
+104	V60	11
+105	XC60	11
+106	XC70	11
+107	V60CC	11
+108	B10M	11
+109	Cab Over Engine HT	11
+110	Cab Over Engine LT	11
+111	F12 w/F7 Cab	11
+112	F6 w/F7 Cab	11
+113	Cab Behind Engine	11
+114	Volvo Trailers	11
+115	B12R	11
+116	B7R	11
+117	B12B	11
+118	B12M	11
+119	B9TL	11
+120	B9R	11
+121	B9S	11
+122	B9L	11
+123	BXR	11
+124	B5R	11
+125	BRLH	11
+126	BXXR	11
+127	Mulsanne	12
+128	Flying Spur	12
+129	Continental	12
+130	Bentayga	12
+131	Focus	13
+132	Fusion	13
+133	Mustang	13
+134	Taurus	13
+135	Edge	13
+136	Escape	13
+137	Expedition	13
+138	Explorer	13
+139	F-150	13
+140	Flex	13
+141	F-250	13
+142	F-350	13
+143	F-450	13
+144	F-550	13
+145	F-650	13
+146	F-750	13
+147	Transit Connect	13
+148	E-350	13
+149	E-450	13
+150	Expedition MAX	13
+151	Motorhome Chassis	13
+152	Fiesta	13
+153	Commercial Chassis	13
+154	C-Max	13
+155	Transit	13
+156	Scion tC	14
+157	Corolla	14
+158	Prius	14
+159	Scion xB	14
+160	Land Cruiser	14
+161	Highlander	14
+162	4Runner	14
+163	RAV4	14
+164	Tacoma	14
+165	Scion FR-S	14
+166	Yaris	14
+167	Avalon	14
+168	Tundra	14
+169	Sienna	14
+170	Camry	14
+171	Sequoia	14
+172	Venza	14
+173	FCHV-adv	14
+174	Celica	14
+175	Paseo	14
+176	Scion iQ	14
+177	Prius V	14
+178	Prius C	14
+179	Mirai	14
+180	Scion iM	14
+181	Accord	15
+182	Civic	15
+183	Pilot	15
+184	CR-V	15
+185	Ridgeline	15
+186	Odyssey	15
+187	Fit	15
+188	CR-Z	15
+189	CB1100	15
+190	CTX1300	15
+191	CTX700	15
+192	Gold Wing	15
+193	NC700X	15
+194	Metropolitan	15
+195	Interceptor	15
+196	ST1300	15
+197	Pacific Coast	15
+198	VFR750F	15
+199	Hawk GT	15
+200	CB-1	15
+201	Tourist Trophy	15
+202	NS50F	15
+203	NX250	15
+204	NX125	15
+205	RC30	15
+206	F12 Berlinetta	16
+207	California T	16
+208	FF	16
+209	La Ferrari	16
+210	458 Italia	16
+211	458	16
+212	F12 Special Series	16
+213	F60 America	16
+214	488	16
+215	F12 tdf (Tour de France)	16
+216	GTC4Lusso	16
+217	812	16
+218	Portofino	16
+219	911	17
+220	Boxster	17
+221	Cayenne	17
+222	Cayman	17
+223	Panamera	17
+224	918	17
+225	Macan	17
+226	718 Boxster	17
+227	718 Cayman	17
+228	328i	18
+229	M3	18
+230	335i	18
+231	335is	18
+232	X6	18
+233	528i	18
+234	535i	18
+235	X5	18
+236	550i	18
+237	X3	18
+238	740i	18
+239	740Li	18
+240	750i	18
+241	750Li	18
+242	760Li	18
+243	Z4	18
+244	750xi	18
+245	750Lxi	18
+246	M6	18
+247	640i	18
+248	650i	18
+249	650xi	18
+250	F 800 GS	18
+251	F 800 R	18
+252	S 1000 RR	18
+253	Equus	19
+254	Santa Fe	19
+255	Tucson	19
+256	Veloster	19
+257	Genesis Coupe	19
+258	Sonata	19
+259	Elantra	19
+260	Azera	19
+261	Accent	19
+262	Genesis	19
+263	Santa Fe Sport	19
+264	Elantra GT	19
+265	Ioniq	19
+266	Kona	19
+267	Santa Fe XL	19
+268	Nexo	19
+269	Veloster N	19
+270	Ampera	20
+271	Ampera-e	20
+272	Ampera-e EV	20
+273	GT-R	21
+274	Versa	21
+275	Versa Note	21
+276	Altima	21
+277	Leaf	21
+278	370Z	21
+279	Sentra	21
+280	Pathfinder	21
+281	Juke	21
+282	Rogue	21
+283	Murano	21
+284	Armada	21
+285	Xterra	21
+286	Quest	21
+287	NV200	21
+288	Frontier	21
+289	Titan	21
+290	NV	21
+291	Maxima	21
+292	Rogue Sport	21
+293	Kicks	21
+294	Rio	22
+295	Soul	22
+296	Forte	22
+297	Rondo	22
+298	Optima	22
+299	Sedona	22
+300	Sorento	22
+301	Sportage	22
+302	Cadenza	22
+303	K900	22
+304	Forte Koup	22
+305	Niro	22
+306	Stinger	22
+307	4C	23
+308	Giulia (952)	23
+309	Stelvio	23
+310	Veyron	24
+311	EB110	24
+312	Chiron	24
+313	GS	25
+314	LS	25
+315	SC	25
+316	IS	25
+317	LX	25
+318	RX	25
+319	GX	25
+320	ES	25
+321	CT	25
+322	RC	25
+323	NX	25
+324	LC	25
+325	UX	25
+326	MX-5	26
+327	Mazda3	26
+328	Mazda5	26
+329	CX-9	26
+330	Mazda6	26
+331	Mazda2	26
+332	CX-5	26
+333	CX-3	26
+334	Evora	28
+335	MV-1	29
+336	500L	30
+337	500	30
+338	Freemont	30
+339	500X	30
+340	124 Spider	30
+341	Ducato	30
+342	505	31
+343	405	31
+344	Legacy	32
+345	Outback	32
+346	Forester	32
+347	Impreza	32
+348	XV CrossTrek	32
+349	WRX	32
+350	BRZ	32
+351	Crosstrek	32
+352	Ascent	32
+353	Outlander	33
+354	Lancer	33
+355	RVR	33
+356	i-MiEV	33
+357	Mirage	33
+358	Diamante	33
+359	Lancer SportBack	33
+360	Lancer Evolution	33
+361	Outlander Sport	33
+362	Low Speed Vehicle	33
+363	Mirage G4	33
+364	Eclipse Cross	33
+365	Quattroporte	34
+366	Granturismo	34
+367	Ghibli	34
+368	Levante	34
+369	ATS	35
+370	CTS	35
+371	ELR	35
+372	XTS	35
+373	Escalade	35
+374	SRX	35
+375	Funeral Coach	35
+376	Armored Vehicle	35
+377	Stretch Limousine	35
+378	CT6	35
+379	Escalade ESV	35
+380	XT5	35
+381	XT4	35
+382	Aveo	36
+383	Camaro	36
+384	Caprice Police Vehicle	36
+385	Corvette	36
+386	Cruze	36
+387	Impala	36
+388	Malibu	36
+389	Sonic	36
+390	Spark	36
+391	SS	36
+392	Volt	36
+393	Captiva Sport	36
+394	Equinox	36
+395	Express	36
+396	Orlando	36
+397	Silverado	36
+398	Suburban	36
+399	Tahoe	36
+400	Traverse	36
+401	City Express	36
+402	Geo Prizm	36
+403	Colorado	36
+404	W4	36
+405	W5	36
+406	Trax	36
+407	9-3	37
+408	9-5	37
+409	Fortwo	38
+410	Fortwo Electric Drive	38
+411	EQ Fortwo	38
+412	300	40
+413	Town and Country	40
+414	200	40
+415	Pacifica	40
+416	Challenger	42
+417	Charger	42
+418	Viper	42
+419	Journey	42
+420	Dart	42
+421	Durango	42
+422	Grand Caravan	42
+423	Model S	43
+424	Model X	43
+425	Model 3	43
+497	Cabrio	4
+\.
+
+

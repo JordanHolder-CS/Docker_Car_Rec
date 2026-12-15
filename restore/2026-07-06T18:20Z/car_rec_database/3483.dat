@@ -1,0 +1,54 @@
+1	Mercedes Bristol	England	f	\N	52.3555	-1.1743
+2	Prototype Dealer 01	Bristol	t	1	51.4545	-2.5879
+3	Prototype Dealer 02	Birmingham	f	2	52.4862	-1.8904
+4	Prototype Dealer 03	Manchester	f	4	53.4808	-2.2426
+5	Prototype Dealer 04	Leeds	t	7	53.8008	-1.5491
+6	Prototype Dealer 05	Liverpool	f	8	53.4084	-2.9916
+7	Prototype Dealer 06	Sheffield	f	10	53.3811	-1.4701
+8	Prototype Dealer 07	Newcastle	t	13	54.9783	-1.6178
+9	Prototype Dealer 08	Nottingham	f	14	52.9548	-1.1581
+10	Prototype Dealer 09	Leicester	f	16	52.6369	-1.1398
+11	Prototype Dealer 10	Cardiff	t	19	51.4816	-3.1791
+12	Prototype Dealer 11	Plymouth	f	20	50.3755	-4.1427
+13	Prototype Dealer 12	Norwich	f	22	52.6309	1.2974
+14	Prototype Dealer 13	Oxford	t	25	51.7520	-1.2577
+15	Prototype Dealer 14	Southampton	f	26	50.9097	-1.4044
+16	Prototype Dealer 15	Cambridge	f	28	52.2053	0.1218
+17	Prototype Dealer 16	Coventry	t	31	52.4068	-1.5197
+18	Prototype Dealer 17	Reading	f	32	51.4543	-0.9781
+19	Prototype Dealer 18	Derby	f	34	52.9225	-1.4746
+20	Prototype Dealer 19	York	t	37	53.9590	-1.0815
+21	Prototype Dealer 20	Exeter	f	38	50.7184	-3.5339
+22	Prototype Dealer 21	Bristol	f	40	51.4545	-2.5879
+23	Prototype Dealer 22	Birmingham	t	43	52.4862	-1.8904
+24	Prototype Dealer 23	Manchester	f	44	53.4808	-2.2426
+25	Prototype Dealer 24	Leeds	f	46	53.8008	-1.5491
+26	Prototype Dealer 25	Liverpool	t	49	53.4084	-2.9916
+27	Prototype Dealer 26	Sheffield	f	50	53.3811	-1.4701
+28	Prototype Dealer 27	Newcastle	f	52	54.9783	-1.6178
+29	Prototype Dealer 28	Nottingham	t	55	52.9548	-1.1581
+30	Prototype Dealer 29	Leicester	f	56	52.6369	-1.1398
+31	Prototype Dealer 30	Cardiff	f	58	51.4816	-3.1791
+32	Prototype Dealer 31	Plymouth	t	61	50.3755	-4.1427
+33	Prototype Dealer 32	Norwich	f	62	52.6309	1.2974
+34	Prototype Dealer 33	Oxford	f	64	51.7520	-1.2577
+35	Prototype Dealer 34	Southampton	t	67	50.9097	-1.4044
+36	Prototype Dealer 35	Cambridge	f	68	52.2053	0.1218
+37	Prototype Dealer 36	Coventry	f	70	52.4068	-1.5197
+38	Prototype Dealer 37	Reading	t	73	51.4543	-0.9781
+39	Prototype Dealer 38	Derby	f	74	52.9225	-1.4746
+40	Prototype Dealer 39	York	f	76	53.9590	-1.0815
+41	Prototype Dealer 40	Exeter	t	79	50.7184	-3.5339
+42	Prototype Dealer 41	Bristol	f	80	51.4545	-2.5879
+43	Prototype Dealer 42	Birmingham	f	82	52.4862	-1.8904
+44	Prototype Dealer 43	Manchester	t	85	53.4808	-2.2426
+45	Prototype Dealer 44	Leeds	f	86	53.8008	-1.5491
+46	Prototype Dealer 45	Liverpool	f	88	53.4084	-2.9916
+47	Prototype Dealer 46	Sheffield	t	91	53.3811	-1.4701
+48	Prototype Dealer 47	Newcastle	f	92	54.9783	-1.6178
+49	Prototype Dealer 48	Nottingham	f	94	52.9548	-1.1581
+50	Prototype Dealer 49	Leicester	t	97	52.6369	-1.1398
+51	Prototype Dealer 50	Cardiff	f	98	51.4816	-3.1791
+\.
+
+
