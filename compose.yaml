@@ -7,6 +7,7 @@ services:
        - .env
     volumes:
       - pgdata:/var/lib/postgresql
+      - ./restore:/docker-entrypoint-initdb.d:dro
     ports:
       - "5432:5432"
     healthcheck:
